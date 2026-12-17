@@ -8,7 +8,7 @@ Dieses Repository dokumentiert den Aufbau einer **Network-Bound Disk Encryption 
 ---
 ## Projektziel
 
-Ein Linux-Server (im Folgenden **Client**) hat eine vollständig verschlüsselte Systemdisk (LUKS2). Er soll beim Start **automatisch entsperrt** werden – aber **nur**, wenn er sich im eigenen Netzwerk befindet.
+Ein Linux-Server (im Folgenden **Client**) hat eine vollständig verschlüsselte Systemdisk (LUKS2). Er soll beim Start **automatisch entsperrt** werden, aber **nur**, wenn er sich im eigenen Netzwerk befindet.
 
 Dafür fragt der Client beim Booten einen **Tang-Server** im internen Netz an. Ist Tang nicht erreichbar (z. B. weil die Disk oder der ganze Server gestohlen wurde), bleibt die Disk gesperrt. Sie lässt sich dann nur noch mit der geheimen Notfall-Passphrase öffnen.
 
