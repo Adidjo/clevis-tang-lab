@@ -24,4 +24,12 @@ Dafür fragt der Client beim Booten einen **Tang-Server** im internen Netz an. I
 
 ## Architektur
 
+<img width="3120" height="1400" alt="Architektur-NBDE" src="https://github.com/user-attachments/assets/9ff36734-0767-4a48-b79c-d205a8b4be94" />
+
+
+## Ablauf beim Booten des Clients
+
+<img width="3120" height="544" alt="Ablauf-NBDE (1)" src="https://github.com/user-attachments/assets/470ba9f2-7b30-4686-9461-6d700265edff" />
+
+
 
