@@ -32,4 +32,5 @@ Dafür fragt der Client beim Booten einen **Tang-Server** im internen Netz an. I
 <img width="3120" height="544" alt="Ablauf-NBDE (1)" src="https://github.com/user-attachments/assets/470ba9f2-7b30-4686-9461-6d700265edff" />
 
 
-
+## Geht das auch bei Windows?
+Clevis und Tang gibt es nur für Linux, weil sie mit der Linux-Verschlüsselung LUKS arbeiten. Windows hat aber eine eigene Lösung mit derselben Idee: BitLocker Network Unlock.
