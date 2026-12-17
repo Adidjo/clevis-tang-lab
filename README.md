@@ -22,8 +22,6 @@ Dafür fragt der Client beim Booten einen **Tang-Server** im internen Netz an. I
 | **Tang** | Kleiner, zustandsloser HTTP-Dienst im internen Netz. Hilft beim Wiederherstellen des Schlüssels, **kennt ihn aber selbst nie**. |
 | **dracut / initramfs** | Bringt Netzwerk und Clevis schon in die frühe Bootphase, damit die Disk vor dem eigentlichen Systemstart entsperrt werden kann. |
 
-Details zum kryptografischen Verfahren (McCallum-Relyea-Austausch) stehen in [docs/08-hintergrund-und-sicherheit.md](docs/08-hintergrund-und-sicherheit.md).
-
 ## Architektur
 
 
